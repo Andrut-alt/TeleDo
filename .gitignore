@@ -1,0 +1,10 @@
+venv/
+ENV/
+env/
+.venv
+
+.env
+
+to-do.txt
+
+*.pyc
